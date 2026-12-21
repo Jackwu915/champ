@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHAMP project</title>
-<meta name="claude:search" content="Project website for CHAMP, a Marie Skłodowska-Curie Postdoctoral Fellowship on chiral nanophotonic architectures for electrically pumped perovskite lasers. Visitors read the project overview, objectives, work plan timeline, team and partners, outputs, send a message through a contact form, and see the EU funding acknowledgement. Dark hero with a drawn chiral nanostructure array and a circularly polarised laser beam, then clean white sections. An academic research project homepage.">
+<meta name="claude:search" content="Project website for CHAMP, a Marie Skłodowska-Curie Postdoctoral Fellowship on chiral nanophotonic architectures for electrically pumped perovskite lasers. Visitors read the project overview, objectives, work plan timeline, team and partners with photos, outputs, send a message through a contact form, and see the EU funding acknowledgement. Dark hero with a drawn chiral nanostructure array and a circularly polarised laser beam, then clean white sections. An academic research project homepage.">
 <meta name="description" content="CHAMP – Chiral Architectures for Electrically Pumped Perovskite Lasers. MSCA Postdoctoral Fellowship at ICMAB-CSIC, funded by the European Union (grant agreement No 101271072).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,6 +93,7 @@ nav a:hover{color:#fff}
 .person h3{margin:0}
 .person p{margin:0;font-size:15px;color:var(--mute)}
 .person a{font-size:14.5px;font-weight:500}
+.photo{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 25%;margin-bottom:8px;background:var(--panel)}
 .mono{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 18px Sora,sans-serif;color:#fff;margin-bottom:8px}
 
 /* outputs */
@@ -107,6 +108,7 @@ nav a:hover{color:#fff}
 .fund .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
 .eu{display:flex;align-items:center;gap:14px;background:#fff;color:var(--eu);padding:14px 18px;border-radius:6px;font:600 15px/1.2 Inter,sans-serif}
 .eu svg{width:84px;height:56px;flex:none}
+.eu-link{color:#fff;font-weight:600}
 .fund p{color:#c9c2d3;font-size:15px;margin:0 0 .6em;max-width:80ch}
 footer{background:var(--night);color:#a9a1b5;font-size:14px;border-top:1px solid #2a2431;padding-block:24px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
@@ -190,10 +192,10 @@ dialog [aria-invalid=true]{border-color:var(--laser)}
 
 <section class="glance">
  <div class="wrap">
-  <div><b>24 months</b><span>Fellowship duration</span></div>
+  <div><b>24 months</b><span>1 Sep 2026 – 31 Aug 2028</span></div>
   <div><b>€194,074.56</b><span>EU contribution</span></div>
   <div><b>3 partners</b><span>ICMAB-CSIC · EPFL · IMEC</span></div>
-  <div><b>101271072</b><span>Grant agreement No</span></div>
+  <div><b>101271072</b><span>Grant agreement No · <a href="https://cordis.europa.eu/project/id/101271072">EU project page ↗</a></span></div>
  </div>
 </section>
 
@@ -289,6 +291,7 @@ dialog [aria-invalid=true]{border-color:var(--laser)}
   <div>
    <p>This project has received funding from the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101271072.</p>
    <p>Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them.</p>
+   <p><a class="eu-link" href="https://cordis.europa.eu/project/id/101271072">CHAMP on CORDIS, the European Commission's official project database ↗</a></p>
   </div>
  </div>
 </section>
@@ -346,13 +349,13 @@ document.getElementById('gantt').innerHTML=months+ROWS.map(r=>`<div class="gr"><
 
 /* team */
 const TEAM=[
- {r:'MSCA Postdoctoral Fellow',n:'Dr. Chun-Sheng Jack Wu',a:'ICMAB-CSIC, Barcelona',p:'Perovskite lasers, photophysics of optical gain and LED device physics. PhD in Physics, Politecnico di Milano / IIT (MSCA ITN PERSEPHONe).',l:['ORCID','https://orcid.org/0000-0002-3084-2175'],c:'#e3263f'},
- {r:'Supervisor',n:'Dr. Agustín Mihi',a:'NANOPTO group, ICMAB-CSIC',p:'Scalable photonic architectures, chiral metasurfaces and soft nanoimprint lithography. ERC Starting Grant holder; coordinator of the EIC Pathfinder RADIANT.',l:['Group website','https://nanopto.icmab.es'],c:'#6a4f7d'},
- {r:'Secondment host · EPFL, Switzerland',n:'Prof. Sascha Feldmann',a:'Laboratory for Energy Materials, EPFL',p:'Ultrafast and chiroptical spectroscopy of soft semiconductors. ERC Starting Grant 2025 (MACHIRO).',l:['Lab website','https://www.epfl.ch/labs/lem/'],c:'#3f6f8f'},
- {r:'Secondment host · IMEC, Belgium',n:'Dr. Robert Gehlhaar',a:'IMEC, Leuven',p:'Perovskite LEDs, photodetectors and thin-film laser diodes. Pulsed electrical injection and industrial cleanroom fabrication.',l:['imec','https://www.imec-int.com'],c:'#7d8ea3'}
+ {r:'MSCA Postdoctoral Fellow',n:'Dr. Chun-Sheng Jack Wu',a:'ICMAB-CSIC, Barcelona',p:'Perovskite lasers, photophysics of optical gain and LED device physics. PhD in Physics, Politecnico di Milano / IIT (MSCA ITN PERSEPHONe).',l:['ORCID','https://orcid.org/0000-0002-3084-2175'],c:'#e3263f',ph:'img/wu.jpg'},
+ {r:'Supervisor',n:'Dr. Agustín Mihi',a:'NANOPTO group, ICMAB-CSIC',p:'Scalable photonic architectures, chiral metasurfaces and soft nanoimprint lithography. ERC Starting Grant holder; coordinator of the EIC Pathfinder RADIANT.',l:['Group website','https://nanopto.icmab.es'],c:'#6a4f7d',ph:'img/mihi.jpg'},
+ {r:'Secondment host · EPFL, Switzerland',n:'Prof. Sascha Feldmann',a:'Laboratory for Energy Materials, EPFL',p:'Ultrafast and chiroptical spectroscopy of soft semiconductors. ERC Starting Grant 2025 (MACHIRO).',l:['Lab website','https://www.epfl.ch/labs/lem/'],c:'#3f6f8f',ph:'img/feldmann.jpg'},
+ {r:'Secondment host · IMEC, Belgium',n:'Dr. Robert Gehlhaar',a:'IMEC, Leuven',p:'Perovskite LEDs, photodetectors and thin-film laser diodes. Pulsed electrical injection and industrial cleanroom fabrication.',l:['imec','https://www.imec-int.com'],c:'#7d8ea3',ph:'img/gehlhaar.jpg'}
 ];
 document.getElementById('teamList').innerHTML=TEAM.map(t=>{const ini=t.n.replace(/^(Dr|Prof)\.\s*/,'').split(/[\s-]+/).map(w=>w[0]).slice(0,2).join('');
- return `<div class="person"><div class="mono" style="background:${t.c}">${esc(ini)}</div><span class="role">${esc(t.r)}</span><h3>${esc(t.n)}</h3><p><em>${esc(t.a)}</em></p><p>${esc(t.p)}</p><a href="${t.l[1]}">${esc(t.l[0])} ↗</a></div>`}).join('');
+ return `<div class="person">${t.ph?`<img class="photo" src="${t.ph}" alt="Photo of ${esc(t.n)}" width="88" height="88" loading="lazy">`:`<div class="mono" style="background:${t.c}">${esc(ini)}</div>`}<span class="role">${esc(t.r)}</span><h3>${esc(t.n)}</h3><p><em>${esc(t.a)}</em></p><p>${esc(t.p)}</p><a href="${t.l[1]}">${esc(t.l[0])} ↗</a></div>`}).join('');
 
 /* EU stars */
 const st=[];for(let i=0;i<12;i++){const a=i*Math.PI/6,x=42+18*Math.sin(a),y=28-18*Math.cos(a);
