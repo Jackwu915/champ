@@ -211,7 +211,7 @@ dialog [aria-invalid=true]{border-color:var(--laser)}
    <div class="recipe">
     <div>
      <svg viewBox="0 0 44 44"><rect x="4" y="14" width="36" height="16" rx="3" fill="#2b2233"/><rect x="4" y="14" width="36" height="5" rx="2" fill="#4a3c58"/><circle cx="22" cy="22" r="5" fill="#e3263f"/></svg>
-     <div><h3>Gain medium: FAPbI<sub>3</sub> perovskite</h3><p>High optical gain (&gt;300 cm⁻¹), carrier mobility above 10 cm²/Vs and low-temperature solution processing. It emits in the near-infrared around 800 nm, inside the biological and telecom windows.</p></div>
+     <div><h3>Gain medium: metal halide perovskite</h3><p>High optical gain (&gt;300 cm⁻¹), carrier mobility above 10 cm²/Vs and low-temperature solution processing. Its emission wavelength can be tuned from the UV to the near-infrared simply by changing the composition.</p></div>
     </div>
     <div>
      <svg viewBox="0 0 44 44"><g fill="none" stroke="#e3263f" stroke-width="3" stroke-linecap="round"><path d="M22 22 C22 12 30 8 34 12"/><path d="M22 22 C30 27 30 36 25 38"/><path d="M22 22 C14 27 6 24 7 18"/></g></svg>
@@ -322,8 +322,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* objectives */
 const OBJ=[
- {k:'OB1 · WP1',h:'Design high-Q, high-g perovskite nanostructures',p:'FDTD simulations using ellipsometry-calibrated optical constants find the geometry that overlaps strong fields with high optical chirality.',t:'<strong>M1</strong>: optimal design of the FAPbI₃ chiral nanophotonic laser diode'},
- {k:'OB2 · WP1',h:'Fabricate the chiral cavity at scale',p:'Soft nanoimprint lithography patterns the cavity without exposing the perovskite to electron beams or harsh solvents.',t:'<strong>M2</strong>: FAPbI₃ chiral nanophotonic structure made by NIL'},
+ {k:'OB1 · WP1',h:'Design high-Q, high-g perovskite nanostructures',p:'FDTD simulations using ellipsometry-calibrated optical constants find the geometry that overlaps strong fields with high optical chirality.',t:'<strong>M1</strong>: optimal design of the perovskite chiral nanophotonic laser diode'},
+ {k:'OB2 · WP1',h:'Fabricate the chiral cavity at scale',p:'Soft nanoimprint lithography patterns the cavity without exposing the perovskite to electron beams or harsh solvents.',t:'<strong>M2</strong>: perovskite chiral nanophotonic structure made by NIL'},
  {k:'OB3 · WP2',h:'Characterise lasing and chirality',p:'Optically pumped lasing, CP emission and ultrafast carrier dynamics are measured, including transient chiroptical spectroscopy at EPFL.',t:'<strong>M3</strong> targets: Q &gt; 5000, g &gt; 1.5, &gt;50 h stable optically pumped lasing'},
  {k:'OB4 · WP3',h:'Integrate the cavity into a laser diode',p:'Full devices are built and tested with pulsed electrical injection, cryogenic if needed, on IMEC\'s industrial-grade lines.',t:'<strong>M4</strong>: electrically injected CP lasing, &gt;5 h stable operation'}
 ];
