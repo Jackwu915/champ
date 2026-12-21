@@ -351,11 +351,11 @@ document.getElementById('gantt').innerHTML=months+ROWS.map(r=>`<div class="gr"><
 const TEAM=[
  {r:'MSCA Postdoctoral Fellow',n:'Dr. Chun-Sheng Jack Wu',a:'ICMAB-CSIC, Barcelona',p:'Perovskite lasers, photophysics of optical gain and LED device physics. PhD in Physics, Politecnico di Milano / IIT (MSCA ITN PERSEPHONe).',l:['ORCID','https://orcid.org/0000-0002-3084-2175'],c:'#e3263f',ph:'img/wu.jpg'},
  {r:'Supervisor',n:'Dr. Agustín Mihi',a:'NANOPTO group, ICMAB-CSIC',p:'Scalable photonic architectures, chiral metasurfaces and soft nanoimprint lithography. ERC Starting Grant holder; coordinator of the EIC Pathfinder RADIANT.',l:['Group website','https://nanopto.icmab.es'],c:'#6a4f7d',ph:'img/mihi.jpg'},
- {r:'Secondment host · EPFL, Switzerland',n:'Prof. Sascha Feldmann',a:'Laboratory for Energy Materials, EPFL',p:'Ultrafast and chiroptical spectroscopy of soft semiconductors. ERC Starting Grant 2025 (MACHIRO).',l:['Lab website','https://www.epfl.ch/labs/lem/'],c:'#3f6f8f',ph:'img/feldmann.jpg'},
+ {r:'Secondment host · EPFL, Switzerland',n:'Prof. Sascha Feldmann',a:'Laboratory for Energy Materials, EPFL',p:'Ultrafast and chiroptical spectroscopy of soft semiconductors. ERC Starting Grant 2025 (MACHIRO).',l:['Lab website','https://www.epfl.ch/labs/lem/'],c:'#3f6f8f',ph:'img/feldmann.jpg',pos:'50% 2%'},
  {r:'Secondment host · IMEC, Belgium',n:'Dr. Robert Gehlhaar',a:'IMEC, Leuven',p:'Perovskite LEDs, photodetectors and thin-film laser diodes. Pulsed electrical injection and industrial cleanroom fabrication.',l:['imec','https://www.imec-int.com'],c:'#7d8ea3',ph:'img/gehlhaar.jpg'}
 ];
 document.getElementById('teamList').innerHTML=TEAM.map(t=>{const ini=t.n.replace(/^(Dr|Prof)\.\s*/,'').split(/[\s-]+/).map(w=>w[0]).slice(0,2).join('');
- return `<div class="person">${t.ph?`<img class="photo" src="${t.ph}" alt="Photo of ${esc(t.n)}" width="88" height="88" loading="lazy">`:`<div class="mono" style="background:${t.c}">${esc(ini)}</div>`}<span class="role">${esc(t.r)}</span><h3>${esc(t.n)}</h3><p><em>${esc(t.a)}</em></p><p>${esc(t.p)}</p><a href="${t.l[1]}">${esc(t.l[0])} ↗</a></div>`}).join('');
+ return `<div class="person">${t.ph?`<img class="photo" src="${t.ph}"${t.pos?` style="object-position:${t.pos}"`:''} alt="Photo of ${esc(t.n)}" width="88" height="88" loading="lazy">`:`<div class="mono" style="background:${t.c}">${esc(ini)}</div>`}<span class="role">${esc(t.r)}</span><h3>${esc(t.n)}</h3><p><em>${esc(t.a)}</em></p><p>${esc(t.p)}</p><a href="${t.l[1]}">${esc(t.l[0])} ↗</a></div>`}).join('');
 
 /* EU stars */
 const st=[];for(let i=0;i<12;i++){const a=i*Math.PI/6,x=42+18*Math.sin(a),y=28-18*Math.cos(a);
